@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+
+# Django
+db.sqlite3
+*.log
+local_settings.py
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Media files (user uploads)
+media/
+
+# Environment variables
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
